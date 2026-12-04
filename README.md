@@ -1,34 +1,33 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:075985,100:38BDF8&height=280&section=header&text=SRAVANI.exe&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Developer%20%7C%20DSA%20Learner%20%7C%20Problem%20Solver&descAlignY=62&descSize=17&animation=twinkling" width="100%"/>
+<!-- ================= HEADER ================= -->
 
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:020617,50:075985,100:38BDF8&text=SRAVANI.exe&fontColor=E0F2FE&fontSize=65&fontAlignY=50&animation=fadeIn&stroke=38BDF8&strokeWidth=1" width="100%" />
+</p>
 
----
+<h3 align="center">
+  Developer | DSA Learner | Problem Solver
+</h3>
 
-## 💻 Technologies I Use
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,html,css,js,react,vite,expressjs,nodejs,mongodb" />
-
-<br><br>
-
-`Java` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `React` &nbsp; `Vite` &nbsp; `Express` &nbsp; `Node.js` &nbsp; `MongoDB`
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Projects;Learning+Data+Structures+%26+Algorithms;Solving+Problems+Every+Day;Turning+Ideas+Into+Code" />
+</p>
 
 ---
 
-## 👀 My Projects
+<!-- ================= TECHNOLOGIES ================= -->
 
-<div align="center">
+## ⚡ Technologies I Use
 
-`MY PROJECT ARSENAL`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,react,vite,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" />
+</p>
 
-</div>
+---
 
-<br>
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 My Projects
 
 <table>
 <tr>
@@ -36,48 +35,26 @@
 
 ### 🏫 College Complaint Management System
 
-> 📢 A web-based platform where students can submit college complaints and administrators can manage them.
+A web application for students to submit complaints and administrators to manage and track them.
 
-**⚙️ Tech Stack**
+**Tech Stack:** React, Vite, Node.js, Express, MongoDB
 
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,expressjs,mongodb" height="32"/>
+[🌐 Live Demo](https://college-complaint-management-system-hzze.onrender.com/)
 
-<br>
-
-`🎓 College` &nbsp; `📢 Complaints` &nbsp; `🍃 MongoDB`
-
-<br><br>
-
-<a href="https://college-complaint-management-system-hzze.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-</a>
-<a href="https://github.com/RajahmundrySravani/College-Complaint-Management-System">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/College-Complaint-Management-System)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧮 SGPA Calculator
+### 🎓 SGPA Calculator
 
-> 📊 A simple web app for calculating SGPA quickly and easily.
+A simple web application to calculate semester GPA based on subject grades and credits.
 
-**⚙️ Tech Stack**
+**Tech Stack:** HTML, CSS, JavaScript
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java" height="32"/>
+[🌐 Live Demo](https://sgpa-calculator-online.netlify.app/)
 
-<br>
-
-`🌐 Web App` &nbsp; `⚡ JavaScript` &nbsp; `☕ Java`
-
-<br><br>
-
-<a href="https://rajahmundrysravani.github.io/sgpa-calculator-online/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-</a>
-<a href="https://github.com/RajahmundrySravani/sgpa-calculator-online">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/sgpa-calculator-online)
 
 </td>
 </tr>
@@ -85,50 +62,26 @@
 <tr>
 <td width="50%" valign="top">
 
-### ⌨️ Typo Tornado
+### 🌪️ Typo Tornado
 
-> ⚡ A typing and coding speed project with WPM tracking.
+An interactive typing project designed to improve typing speed and accuracy.
 
-**⚙️ Tech Stack**
+**Tech Stack:** HTML, CSS, JavaScript
 
-<img src="https://skillicons.dev/icons?i=html,css,js" height="32"/>
-
-<br>
-
-`⌨️ Typing` &nbsp; `📈 WPM`
-
-<br><br>
-
-<a href="https://rajahmundrysravani.github.io/typo-tornado/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-</a>
-<a href="https://github.com/RajahmundrySravani/typo-tornado">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/typo-tornado)
 
 </td>
 <td width="50%" valign="top">
 
 ### ✈️ Airline Ticket Booking
 
-> 🎫 A frontend booking system with fare calculation logic.
+A basic airline ticket booking application with a user-friendly interface.
 
-**⚙️ Tech Stack**
+**Tech Stack:** HTML, CSS, JavaScript, C
 
-<img src="https://skillicons.dev/icons?i=html,css,js,c" height="32"/>
+[🌐 Live Demo](https://rajahmundysravani.github.io/airline-ticket-booking/)
 
-<br>
-
-`🎫 Booking` &nbsp; `💰 Fare Logic` &nbsp; `⚙️ C`
-
-<br><br>
-
-<a href="https://rajahmundrysravani.github.io/airline-ticket-booking/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-</a>
-<a href="https://github.com/RajahmundrySravani/airline-ticket-booking">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/airline-ticket-booking)
 
 </td>
 </tr>
@@ -136,47 +89,24 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Portfolio
+### 💼 Personal Portfolio
 
-> 💻 My personal portfolio showcasing my work and skills.
+A portfolio website showcasing my skills, projects, and development journey.
 
-**⚙️ Tech Stack**
+**Tech Stack:** HTML, CSS, JavaScript
 
-<img src="https://skillicons.dev/icons?i=html,css" height="32"/>
-
-<br>
-
-`👩‍💻 Portfolio` &nbsp; `🎨 UI`
-
-<br><br>
-
-<a href="https://github.com/RajahmundrySravani/Portfolio-CO">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/Portfolio-CO)
 
 </td>
 <td width="50%" valign="top">
 
 ### ▶️ YouTube Clone
 
-> 🎬 A frontend recreation of the YouTube interface.
+A frontend project inspired by the YouTube interface.
 
-**⚙️ Tech Stack**
+**Tech Stack:** HTML, CSS, JavaScript
 
-<img src="https://skillicons.dev/icons?i=html,css" height="32"/>
-
-<br>
-
-`🎬 UI Clone` &nbsp; `🌐 Frontend`
-
-<br><br>
-
-<a href="https://rajahmundrysravani.github.io/youtube-clone/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-</a>
-<a href="https://github.com/RajahmundrySravani/youtube-clone">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Source Code](https://github.com/RajahmundrySravani/youtube-clone)
 
 </td>
 </tr>
@@ -186,105 +116,96 @@
 
 ### 🏥 Healthcare Big Data Pipeline
 
-> 📊 A Python-based project for healthcare data analytics.
+A project focused on healthcare analytics using data processing techniques.
 
-**⚙️ Tech Stack**
+**Tech Stack:** Python
 
-<img src="https://skillicons.dev/icons?i=python" height="32"/>
-
-<br>
-
-`🐍 Python` &nbsp; `📊 Big Data`
-
-<br><br>
-
-<a href="https://github.com/RajahmundrySravani/Development-of-Big-Data-Pipeline-for-Healthcare-Analytics-using-Python">
-<img src="https://img.shields.io/badge/VIEW_CODE-075985?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-</a>
+[💻 Explore My Repositories](https://github.com/RajahmundrySravani?tab=repositories)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 More Projects
+### 🔍 More Projects
 
-> 💡 Explore my other repositories to discover more projects and experiments.
+Explore more of my experiments, learning projects, and development work.
 
-<br><br>
-
-<a href="https://github.com/RajahmundrySravani?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-075985?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
-</a>
+[💻 View All Repositories](https://github.com/RajahmundrySravani?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-<br>
+---
 
-<div align="center">
+<!-- ================= GITHUB STATS ================= -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=%3E+loading+next+project...;%3E+more+missions+incoming...;%3E+building+something+new+%F0%9F%9A%80" />
+## 📊 GitHub Statistics
 
-<br>
-
-<a href="https://github.com/RajahmundrySravani?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-075985?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories"/>
-</a>
-
-</div>
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=RajahmundrySravani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1" alt="GitHub Statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RajahmundrySravani&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+</p>
 
 ---
+
+<!-- ================= CODING STREAK ================= -->
 
 ## 🔥 Coding Streak
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=RajahmundrySravani&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=94A3B8&timezone=Asia%2FKolkata" width="70%" alt="GitHub Coding Streak"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RajahmundrySravani&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=94A3B8&timezone=Asia%2FKolkata" width="70%" alt="GitHub Coding Streak" />
+</p>
 
 ---
 
+<!-- ================= 3D CONTRIBUTION GRAPH ================= -->
 
-## 🐍 Contribution Snake
+## 🌊 3D Contribution Skyline
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RajahmundrySravani/RajahmundrySravani/main/output/contribution-3d.svg" width="100%" alt="3D GitHub Contribution Skyline" />
+</p>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/RajahmundrySravani/RajahmundrySravani/output/sravani-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/RajahmundrySravani/RajahmundrySravani/output/sravani-snake.svg"
-  />
-  <img
-    alt="Blue GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/RajahmundrySravani/RajahmundrySravani/output/sravani-snake.svg"
-    width="95%"
-  />
-</picture>
-
-<br>
-
-`KEEP CODING • KEEP BUILDING • KEEP GROWING ⚡`
-
-</div>
-
+<p align="center">
+  <i>Every contribution builds the skyline. Keep coding!</i>
+</p>
 
 ---
 
-<div align="center">
+<!-- ================= CODING ACTIVITY ================= -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=%3E+keep+learning...;%3E+keep+building...;%3E+keep+debugging...;%3E+system.status%3Dlearning" />
+## 💻 Coding Activity
 
-<br><br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RajahmundrySravani/RajahmundrySravani/main/output/activity-graph.svg" width="100%" alt="GitHub Coding Activity Graph" />
+</p>
 
-### 💙 Thanks for visiting, Buddy! 💙
+---
 
-</div>
+<!-- ================= CONNECT ================= -->
 
-<br>
+## 🌐 Connect With Me
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:020617&height=100&section=footer" width="100%"/>
+<p align="center">
+  <a href="https://github.com/RajahmundrySravani">
+    <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  </a>
+  <a href="https://www.linkedin.com/in/sravani-rajahmundry-388540347/">
+    <img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+  </a>
+  <a href="https://www.codechef.com/users/sravan_x_sun21">
+    <img src="https://img.shields.io/badge/CodeChef-020617?style=for-the-badge&logo=codechef&logoColor=38BDF8" />
+  </a>
+</p>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building.+Keep+Growing." />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:38BDF8&height=100&section=footer" width="100%" />
+</p>
