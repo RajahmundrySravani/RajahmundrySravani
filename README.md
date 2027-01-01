@@ -15,15 +15,7 @@
 
 ---
 
-<!-- ================= TECHNOLOGIES ================= -->
 
-## ⚡ Technologies I Use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,react,vite,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" />
-</p>
-
----
 
 <!-- ================= PROJECTS ================= -->
 
